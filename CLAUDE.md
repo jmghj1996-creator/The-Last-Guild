@@ -42,6 +42,10 @@ after it runs `project.yaml` holds the real values.
 
 @.claude/docs/coordination-rules.md
 
+**Multi-agent work on The Last Guild** (workstreams, slices, branches, handoff):
+
+@AGENTS.md
+
 ## Collaboration Protocol
 
 **User-driven collaboration, not autonomous execution.**
